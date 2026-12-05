@@ -1,0 +1,6 @@
+{
+  "name": "Clínica de Semiología Oculta (Decodificador Fenomenológico)",
+  "description": "Entrenamiento clínico multimodal para Maestría en Psicología Clínica: decodificación cognitiva, emocional y conductual según DSM-5-TR y CIE-11 con supervisión socrática IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
